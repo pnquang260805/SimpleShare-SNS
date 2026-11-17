@@ -60,8 +60,9 @@ public class PostService {
         return postRepository.findById(postId).orElseThrow(() -> new RuntimeException("Post not exist"));
     }
 
-    public void deletePost(String postId) {
+    public void deletePost(Integer userId, String postId) {
         postRepository.delete(postRepository.findById(postId).orElseThrow(() -> new RuntimeException("Post not found")));
+        s3Service.deleteObjects(userId, postId);
     }
 
     public void deletePosts(List<Post> posts){
