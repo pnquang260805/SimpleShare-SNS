@@ -6,6 +6,8 @@ import com.qpn.tumblrclone.common.Mapping;
 import com.qpn.tumblrclone.model.User;
 import com.qpn.tumblrclone.service.UserPostService;
 import com.qpn.tumblrclone.service.UserService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
@@ -16,6 +18,8 @@ import java.util.List;
 @RestController
 @RequestMapping("/user") // Đây mới là routing
 public class UserController {
+    private static final Logger log = LoggerFactory.getLogger(UserController.class);
+
     @Autowired private UserService userService;
     @Autowired private Mapping mapping;
     @Autowired private UserPostService userPostService;
@@ -36,6 +40,7 @@ public class UserController {
     public UserResponse findMe(@AuthenticationPrincipal Jwt jwt){
         Integer userId = Integer.valueOf(jwt.getSubject());
         User user = userService.findById(userId);
+        log.info(String.format("Find user %d", userId));
         return mapping.userResponseMapping(user);
     }
 

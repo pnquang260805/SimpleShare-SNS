@@ -31,3 +31,11 @@ s3:
   secretKey: password
   bucket: my-bucket
   region: us-east-1
+
+logging:
+  level:
+    root: INFO
+  file:
+    name: "log/app.log"
+  pattern:
+    console: "%d{HH:mm:ss} %-5level %logger{36} - %msg%n"

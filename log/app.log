@@ -1,0 +1,43 @@
+2026-11-21T15:32:21.847+07:00  INFO 24948 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 24948 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-11-21T15:32:21.849+07:00  INFO 24948 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-21T15:32:22.295+07:00  INFO 24948 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-21T15:32:22.331+07:00  INFO 24948 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 2 JPA repository interfaces.
+2026-11-21T15:32:22.706+07:00  INFO 24948 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-11-21T15:32:22.716+07:00  INFO 24948 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-21T15:32:22.717+07:00  INFO 24948 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-21T15:32:22.769+07:00  INFO 24948 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 890 ms
+2026-11-21T15:32:22.900+07:00  INFO 24948 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-21T15:32:22.969+07:00  INFO 24948 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-21T15:32:23.331+07:00  INFO 24948 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-21T15:32:23.364+07:00  INFO 24948 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-21T15:32:28.561+07:00  INFO 24948 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-11-21T15:32:28.562+07:00  INFO 24948 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-21T15:32:28.587+07:00  WARN 24948 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-21T15:32:28.608+07:00  INFO 24948 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/mydb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: MYDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-21T15:32:29.479+07:00  INFO 24948 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-21T15:32:29.524+07:00  INFO 24948 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-21T15:32:30.021+07:00  INFO 24948 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-21T15:32:30.180+07:00  WARN 24948 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-21T15:32:30.530+07:00  INFO 24948 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-11-21T15:32:30.575+07:00  INFO 24948 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-11-21T15:32:30.579+07:00  INFO 24948 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 9.088 seconds (process running for 9.624)
+2026-11-21T15:32:34.061+07:00  INFO 24948 --- [tumblrclone] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-21T15:32:34.061+07:00  INFO 24948 --- [tumblrclone] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-21T15:32:34.064+07:00  INFO 24948 --- [tumblrclone] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-11-21T15:32:34.216+07:00  INFO 24948 --- [tumblrclone] [http-nio-8080-exec-3] c.q.t.controller.UserController          : Find user 2
+2026-11-21T15:43:38.076+07:00  INFO 24948 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-21T15:43:38.083+07:00  INFO 24948 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-21T15:43:38.088+07:00  INFO 24948 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-21T15:43:38.090+07:00  INFO 24948 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-21T15:43:38.092+07:00  INFO 24948 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
