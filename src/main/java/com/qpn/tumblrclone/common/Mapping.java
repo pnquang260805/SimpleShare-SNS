@@ -16,25 +16,22 @@ public class Mapping {
 //    @Bean Để thì nó sẽ có autowired
     @Autowired private S3Service s3Service;
     public PostResponse postMapping(Post post){
-        PostResponse response = new PostResponse();
-        response.setId(post.getId());
-        response.setContent(post.getContent());
-        response.setUserId(post.getUser().getId());
-        response.setPostedTime(post.getPostedTime());
-        // ???????????????????????????????
-        response.setMediaUrl(post.getMediaUrl().stream().map(s3Service::generatePresignedUrl).toList());
-        return response;
+        return PostResponse.builder()
+                .id(post.getId())
+                .content(post.getContent())
+                .mediaUrl(post.getMediaUrl().stream().map(s3Service::generatePresignedUrl).toList())
+                .postedTime(post.getPostedTime())
+                .userId(post.getUser().getId())
+                .build();
     }
 
     public UserResponse userResponseMapping(User user){
-        UserResponse response = new UserResponse();
-        // Tại sao???????????????????????
-        List<Post> posts = user.getPosts() != null ? user.getPosts() : List.of(); // fix lỗi Cannot invoke "java.util.List.stream()" because the return value of "com.qpn.tumblrclone.model.User.getPosts()" is null
-        response.setPostResponses(posts.stream().map(this::postMapping).toList());
-        response.setUsername(user.getUsername());
-        response.setId(user.getId());
-        response.setEmail(user.getEmail());
-        response.setDisplayName(user.getDisplayName());
-        return response;
+        return UserResponse.builder()
+                .postResponses(user.getPosts().stream().map(this::postMapping).toList())
+                .username(user.getUsername())
+                .id(user.getId())
+                .email(user.getEmail())
+                .displayName(user.getDisplayName())
+                .build();
     }
 }
