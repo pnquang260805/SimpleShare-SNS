@@ -35,7 +35,7 @@ public class S3ClientConfig {
     @Bean
     public S3Presigner s3Presigner() {
         return S3Presigner.builder()
-                .endpointOverride(URI.create("http://localhost:9000"))
+                .endpointOverride(URI.create(S3_ENDPOINT))
                 .region(Region.US_EAST_1)
                 .credentialsProvider(StaticCredentialsProvider.create(
                         AwsBasicCredentials.create(ACCESS_KEY, SECRET_KEY)))
