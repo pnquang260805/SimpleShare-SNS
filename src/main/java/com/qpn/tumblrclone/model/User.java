@@ -10,7 +10,6 @@ import lombok.Setter;
 import java.util.ArrayList;
 import java.util.List;
 
-@AllArgsConstructor
 @NoArgsConstructor
 @Getter
 @Setter
@@ -33,4 +32,14 @@ public class User {
     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
     @JsonIgnore
     private List<Post> posts = new ArrayList<>();
+
+    // Danh sách các dòng mà MÌNH là người follow
+    @OneToMany(mappedBy = "follower")
+    private List<Following> followings = new ArrayList<>();
+
+    // Danh sách các dòng người khác follow mình
+    // nghĩa là: "khóa ngoại nằm bên entity Following, ở field tên follower". Phía User không có cột nào cả, nó chỉ là cách xem ngược lại.
+    // mappedBy = "follower" → lấy các dòng Following mà follower = mình → mình đang follow ai
+    @OneToMany(mappedBy = "followed")
+    private List<Following> followed = new ArrayList<>();
 }

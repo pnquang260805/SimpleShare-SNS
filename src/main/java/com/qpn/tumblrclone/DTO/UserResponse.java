@@ -15,4 +15,5 @@ public class UserResponse {
     private String email;
     private String displayName;
     private List<PostResponse> postResponses;
+    private List<Integer> followingIds;
 }

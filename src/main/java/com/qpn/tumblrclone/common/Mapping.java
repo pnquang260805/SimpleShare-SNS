@@ -1,7 +1,9 @@
 package com.qpn.tumblrclone.common;
 
+import com.qpn.tumblrclone.DTO.FollowRequest;
 import com.qpn.tumblrclone.DTO.PostResponse;
 import com.qpn.tumblrclone.DTO.UserResponse;
+import com.qpn.tumblrclone.model.Following;
 import com.qpn.tumblrclone.model.Post;
 import com.qpn.tumblrclone.model.User;
 import com.qpn.tumblrclone.service.S3Service;
@@ -28,6 +30,7 @@ public class Mapping {
     public UserResponse userResponseMapping(User user){
         return UserResponse.builder()
                 .postResponses(user.getPosts().stream().map(this::postMapping).toList())
+                .followingIds(user.getFollowings().stream().map(x -> x.getFollowed().getId()).toList()) // mình đang theo dõi
                 .username(user.getUsername())
                 .id(user.getId())
                 .email(user.getEmail())
