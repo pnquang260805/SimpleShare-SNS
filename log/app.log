@@ -1,19 +1,19 @@
-2026-11-28T12:51:17.121+07:00  INFO 20296 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 20296 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
-2026-11-28T12:51:17.126+07:00  INFO 20296 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-11-28T12:51:17.687+07:00  INFO 20296 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-28T12:51:17.733+07:00  INFO 20296 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 3 JPA repository interfaces.
-2026-11-28T12:51:18.226+07:00  INFO 20296 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-28T12:51:18.243+07:00  INFO 20296 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-28T12:51:18.243+07:00  INFO 20296 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-11-28T12:51:18.318+07:00  INFO 20296 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1153 ms
-2026-11-28T12:51:18.508+07:00  INFO 20296 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-28T12:51:18.606+07:00  INFO 20296 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
-2026-11-28T12:51:19.041+07:00  INFO 20296 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-28T12:51:19.077+07:00  INFO 20296 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-11-28T12:51:24.429+07:00  INFO 20296 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
-2026-11-28T12:51:24.430+07:00  INFO 20296 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-11-28T12:51:24.474+07:00  WARN 20296 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-28T12:51:24.496+07:00  INFO 20296 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-01T09:12:28.872+07:00  INFO 23364 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 23364 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:12:28.877+07:00  INFO 23364 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:12:29.588+07:00  INFO 23364 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:12:29.644+07:00  INFO 23364 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:12:30.150+07:00  INFO 23364 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:12:30.166+07:00  INFO 23364 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:12:30.167+07:00  INFO 23364 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:12:30.222+07:00  INFO 23364 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1308 ms
+2026-12-01T09:12:30.404+07:00  INFO 23364 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:12:30.484+07:00  INFO 23364 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:12:30.959+07:00  INFO 23364 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:12:30.995+07:00  INFO 23364 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:12:38.412+07:00  INFO 23364 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:12:38.415+07:00  INFO 23364 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:12:38.450+07:00  WARN 23364 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:12:38.473+07:00  INFO 23364 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:h2:file:./data/mydb]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -25,21 +25,413 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-11-28T12:51:25.610+07:00  INFO 20296 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-28T12:51:25.670+07:00  INFO 20296 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T12:51:26.387+07:00  INFO 20296 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-11-28T12:51:26.613+07:00  WARN 20296 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-28T12:51:27.047+07:00  INFO 20296 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
-2026-11-28T12:51:27.096+07:00  INFO 20296 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-28T12:51:27.100+07:00  INFO 20296 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 10.474 seconds (process running for 11.039)
-2026-11-28T12:52:19.911+07:00  INFO 20296 --- [tumblrclone] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-11-28T12:52:19.911+07:00  INFO 20296 --- [tumblrclone] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-11-28T12:52:19.917+07:00  INFO 20296 --- [tumblrclone] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
-2026-11-28T12:52:29.825+07:00 ERROR 20296 --- [tumblrclone] [http-nio-8080-exec-5] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because the return value of "com.qpn.tumblrclone.model.User.getPosts()" is null] with root cause
+2026-12-01T09:12:38.676+07:00 ERROR 23364 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Association 'com.qpn.tumblrclone.model.Likes.postId' targets the type 'java.lang.String' which is not an '@Entity' type
+2026-12-01T09:12:38.676+07:00  WARN 23364 --- [tumblrclone] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Association 'com.qpn.tumblrclone.model.Likes.postId' targets the type 'java.lang.String' which is not an '@Entity' type
+2026-12-01T09:12:38.676+07:00  INFO 23364 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:12:38.773+07:00  INFO 23364 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:12:38.775+07:00  INFO 23364 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-01T09:12:38.792+07:00  INFO 23364 --- [tumblrclone] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
 
-java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because the return value of "com.qpn.tumblrclone.model.User.getPosts()" is null
-	at com.qpn.tumblrclone.common.Mapping.userResponseMapping(Mapping.java:32) ~[classes/:na]
-	at com.qpn.tumblrclone.controller.UserController.createUser(UserController.java:32) ~[classes/:na]
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-01T09:12:38.804+07:00 ERROR 23364 --- [tumblrclone] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Association 'com.qpn.tumblrclone.model.Likes.postId' targets the type 'java.lang.String' which is not an '@Entity' type
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1815) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.qpn.tumblrclone.TumblrcloneApplication.main(TumblrcloneApplication.java:9) ~[classes/:na]
+Caused by: org.hibernate.AnnotationException: Association 'com.qpn.tumblrclone.model.Likes.postId' targets the type 'java.lang.String' which is not an '@Entity' type
+	at org.hibernate.boot.model.internal.ToOneFkSecondPass.doSecondPass(ToOneFkSecondPass.java:113) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processEndOfQueue(InFlightMetadataCollectorImpl.java:1866) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processFkSecondPassesInOrder(InFlightMetadataCollectorImpl.java:1816) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.processSecondPasses(InFlightMetadataCollectorImpl.java:1729) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.coordinateProcessors(MetadataBuildingProcess.java:361) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:209) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1388) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1468) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1450) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	... 15 common frames omitted
+
+2026-12-01T09:17:28.940+07:00  INFO 1376 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 1376 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:17:28.943+07:00  INFO 1376 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:17:29.399+07:00  INFO 1376 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:17:29.439+07:00  INFO 1376 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:17:29.803+07:00  INFO 1376 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:17:29.815+07:00  INFO 1376 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:17:29.816+07:00  INFO 1376 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:17:29.858+07:00  INFO 1376 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 879 ms
+2026-12-01T09:17:29.980+07:00  INFO 1376 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:17:30.018+07:00  INFO 1376 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:17:30.313+07:00  INFO 1376 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:17:30.337+07:00  INFO 1376 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:17:35.515+07:00  INFO 1376 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:17:35.517+07:00  INFO 1376 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:17:35.534+07:00  WARN 1376 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:17:35.548+07:00  INFO 1376 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/mydb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: MYDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-01T09:17:36.375+07:00  INFO 1376 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T09:17:36.421+07:00  WARN 1376 --- [tumblrclone] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+    create table like (
+        id integer generated by default as identity,
+        post_id varchar(255),
+        user_id integer,
+        primary key (id)
+    )" via JDBC [Syntax error in SQL statement "\000d\000a    create table [*]like (\000d\000a        id integer generated by default as identity,\000d\000a        post_id varchar(255),\000d\000a        user_id integer,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier";]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    create table like (
+        id integer generated by default as identity,
+        post_id varchar(255),
+        user_id integer,
+        primary key (id)
+    )" via JDBC [Syntax error in SQL statement "\000d\000a    create table [*]like (\000d\000a        id integer generated by default as identity,\000d\000a        post_id varchar(255),\000d\000a        user_id integer,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier";]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:91) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:566) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:506) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.createTable(AbstractSchemaMigrator.java:305) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.GroupedSchemaMigratorImpl.performTablesMigration(GroupedSchemaMigratorImpl.java:80) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:220) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:96) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:269) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.qpn.tumblrclone.TumblrcloneApplication.main(TumblrcloneApplication.java:9) ~[classes/:na]
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    create table [*]like (\000d\000a        id integer generated by default as identity,\000d\000a        post_id varchar(255),\000d\000a        user_id integer,\000d\000a        primary key (id)\000d\000a    )"; expected "identifier"; SQL statement:
+
+    create table like (
+        id integer generated by default as identity,
+        post_id varchar(255),
+        user_id integer,
+        primary key (id)
+    ) [42001-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getSyntaxError(DbException.java:261) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifier(Parser.java:5568) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5503) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5532) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseCreateTable(Parser.java:8908) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseCreate(Parser.java:6483) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parsePrepared(Parser.java:648) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:584) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:559) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.prepareCommand(Parser.java:487) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:647) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:563) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1160) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:86) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	... 38 common frames omitted
+
+2026-12-01T09:17:36.428+07:00  WARN 1376 --- [tumblrclone] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table if exists like 
+       add constraint FKj35osr3kh1hqyyteiulf4evo0 
+       foreign key (post_id) 
+       references post" via JDBC [Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FKj35osr3kh1hqyyteiulf4evo0 \000d\000a       foreign key (post_id) \000d\000a       references post"; expected "identifier";]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table if exists like 
+       add constraint FKj35osr3kh1hqyyteiulf4evo0 
+       foreign key (post_id) 
+       references post" via JDBC [Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FKj35osr3kh1hqyyteiulf4evo0 \000d\000a       foreign key (post_id) \000d\000a       references post"; expected "identifier";]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:91) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:566) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:506) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applyForeignKeys(AbstractSchemaMigrator.java:438) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:256) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:96) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:269) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.qpn.tumblrclone.TumblrcloneApplication.main(TumblrcloneApplication.java:9) ~[classes/:na]
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FKj35osr3kh1hqyyteiulf4evo0 \000d\000a       foreign key (post_id) \000d\000a       references post"; expected "identifier"; SQL statement:
+
+    alter table if exists like 
+       add constraint FKj35osr3kh1hqyyteiulf4evo0 
+       foreign key (post_id) 
+       references post [42001-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getSyntaxError(DbException.java:261) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifier(Parser.java:5568) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5503) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5532) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseAlterTable(Parser.java:8127) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseAlter(Parser.java:7163) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parsePrepared(Parser.java:632) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:584) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:559) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.prepareCommand(Parser.java:487) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:647) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:563) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1160) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:86) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	... 37 common frames omitted
+
+2026-12-01T09:17:36.429+07:00  WARN 1376 --- [tumblrclone] [main] o.h.t.s.i.ExceptionHandlerLoggedImpl     : GenerationTarget encountered exception accepting command : Error executing DDL "
+    alter table if exists like 
+       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 
+       foreign key (user_id) 
+       references users" via JDBC [Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 \000d\000a       foreign key (user_id) \000d\000a       references users"; expected "identifier";]
+
+org.hibernate.tool.schema.spi.CommandAcceptanceException: Error executing DDL "
+    alter table if exists like 
+       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 
+       foreign key (user_id) 
+       references users" via JDBC [Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 \000d\000a       foreign key (user_id) \000d\000a       references users"; expected "identifier";]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:91) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlString(AbstractSchemaMigrator.java:566) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applySqlStrings(AbstractSchemaMigrator.java:506) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.applyForeignKeys(AbstractSchemaMigrator.java:438) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.performMigration(AbstractSchemaMigrator.java:256) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.internal.AbstractSchemaMigrator.doMigration(AbstractSchemaMigrator.java:96) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.performDatabaseAction(SchemaManagementToolCoordinator.java:269) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.lambda$process$1(SchemaManagementToolCoordinator.java:101) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at java.base/java.util.HashMap.forEach(HashMap.java:1429) ~[na:na]
+	at org.hibernate.tool.schema.spi.SchemaManagementToolCoordinator.process(SchemaManagementToolCoordinator.java:100) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryObserverForSchemaExport.sessionFactoryCreated(SessionFactoryObserverForSchemaExport.java:35) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryObserverChain.sessionFactoryCreated(SessionFactoryObserverChain.java:33) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryImpl.<init>(SessionFactoryImpl.java:327) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.internal.SessionFactoryRegistry.instantiateSessionFactory(SessionFactoryRegistry.java:64) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.SessionFactoryBuilderImpl.build(SessionFactoryBuilderImpl.java:458) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1452) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.qpn.tumblrclone.TumblrcloneApplication.main(TumblrcloneApplication.java:9) ~[classes/:na]
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "\000d\000a    alter table if exists [*]like \000d\000a       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 \000d\000a       foreign key (user_id) \000d\000a       references users"; expected "identifier"; SQL statement:
+
+    alter table if exists like 
+       add constraint FK8h5k2lx0776xjpd72jsh6bhi1 
+       foreign key (user_id) 
+       references users [42001-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.message.DbException.getSyntaxError(DbException.java:261) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifier(Parser.java:5568) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5503) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.readIdentifierWithSchema(Parser.java:5532) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseAlterTable(Parser.java:8127) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parseAlter(Parser.java:7163) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parsePrepared(Parser.java:632) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:584) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.parse(Parser.java:559) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.command.Parser.prepareCommand(Parser.java:487) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:647) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:563) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1160) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:245) ~[h2-2.4.240.jar:2.4.240]
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231) ~[h2-2.4.240.jar:2.4.240]
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:95) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.tool.schema.internal.exec.GenerationTargetToDatabase.accept(GenerationTargetToDatabase.java:86) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	... 37 common frames omitted
+
+2026-12-01T09:17:36.430+07:00  INFO 1376 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:17:37.162+07:00  INFO 1376 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-01T09:17:37.378+07:00  WARN 1376 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T09:17:37.781+07:00  INFO 1376 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-12-01T09:17:37.824+07:00  INFO 1376 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-01T09:17:37.828+07:00  INFO 1376 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 9.268 seconds (process running for 9.61)
+2026-12-01T09:18:07.208+07:00  INFO 1376 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01T09:18:07.216+07:00  INFO 1376 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-01T09:18:07.220+07:00  INFO 1376 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:18:07.221+07:00  INFO 1376 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:18:07.222+07:00  INFO 1376 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:18:10.124+07:00  INFO 28292 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 28292 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:18:10.127+07:00  INFO 28292 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:18:10.592+07:00  INFO 28292 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:18:10.633+07:00  INFO 28292 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:18:11.012+07:00  INFO 28292 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:18:11.024+07:00  INFO 28292 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:18:11.025+07:00  INFO 28292 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:18:11.072+07:00  INFO 28292 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 910 ms
+2026-12-01T09:18:11.193+07:00  INFO 28292 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:18:11.233+07:00  INFO 28292 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:18:11.529+07:00  INFO 28292 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:18:11.553+07:00  INFO 28292 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:18:16.750+07:00  INFO 28292 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:18:16.752+07:00  INFO 28292 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:18:16.772+07:00  WARN 28292 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:18:16.787+07:00  INFO 28292 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/mydb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: MYDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-01T09:18:17.460+07:00  INFO 28292 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T09:18:17.505+07:00  INFO 28292 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:18:17.891+07:00  INFO 28292 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-01T09:18:18.080+07:00  WARN 28292 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T09:18:18.410+07:00  INFO 28292 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-12-01T09:18:18.453+07:00  INFO 28292 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-01T09:18:18.457+07:00  INFO 28292 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 8.745 seconds (process running for 9.237)
+2026-12-01T09:18:34.381+07:00  INFO 28292 --- [tumblrclone] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T09:18:34.381+07:00  INFO 28292 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T09:18:34.388+07:00  INFO 28292 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-12-01T09:19:01.918+07:00  INFO 28292 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01T09:19:01.926+07:00  INFO 28292 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-01T09:19:01.929+07:00  INFO 28292 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:19:01.932+07:00  INFO 28292 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:19:01.933+07:00  INFO 28292 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:19:04.850+07:00  INFO 26244 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 26244 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:19:04.850+07:00  INFO 26244 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:19:05.330+07:00  INFO 26244 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:19:05.371+07:00  INFO 26244 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:19:05.769+07:00  INFO 26244 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:19:05.781+07:00  INFO 26244 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:19:05.781+07:00  INFO 26244 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:19:05.825+07:00  INFO 26244 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 927 ms
+2026-12-01T09:19:05.944+07:00  INFO 26244 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:19:05.981+07:00  INFO 26244 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:19:06.327+07:00  INFO 26244 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:19:06.356+07:00  INFO 26244 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:19:11.556+07:00  INFO 26244 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:19:11.558+07:00  INFO 26244 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:19:11.573+07:00  WARN 26244 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:19:11.586+07:00  INFO 26244 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/mydb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: MYDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-01T09:19:12.300+07:00  INFO 26244 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T09:19:12.349+07:00  INFO 26244 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:19:12.738+07:00  INFO 26244 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-01T09:19:12.919+07:00  WARN 26244 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T09:19:13.253+07:00  INFO 26244 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-12-01T09:19:13.294+07:00  INFO 26244 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-01T09:19:13.298+07:00  INFO 26244 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 8.852 seconds (process running for 9.219)
+2026-12-01T09:19:16.277+07:00  INFO 26244 --- [tumblrclone] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T09:19:16.277+07:00  INFO 26244 --- [tumblrclone] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T09:19:16.279+07:00  INFO 26244 --- [tumblrclone] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-01T09:20:12.140+07:00 ERROR 26244 --- [tumblrclone] [http-nio-8080-exec-7] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because the return value of "com.qpn.tumblrclone.model.Post.getLikes()" is null] with root cause
+
+java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because the return value of "com.qpn.tumblrclone.model.Post.getLikes()" is null
+	at com.qpn.tumblrclone.common.Mapping.postMapping(Mapping.java:29) ~[classes/:na]
+	at com.qpn.tumblrclone.controller.PostController.createPost(PostController.java:27) ~[classes/:na]
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.10.jar:7.0.10]
@@ -75,7 +467,7 @@ java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because 
 	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198) ~[spring-security-web-7.1.2.jar:7.1.2]
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387) ~[spring-security-web-7.1.2.jar:7.1.2]
-	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:176) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
+	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:209) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387) ~[spring-security-web-7.1.2.jar:7.1.2]
 	at org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:98) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
@@ -136,27 +528,27 @@ java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because 
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
 	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
 
-2026-11-28T12:54:30.927+07:00  INFO 20296 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-28T12:54:30.934+07:00  INFO 20296 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-28T12:54:31.133+07:00  INFO 20296 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T12:54:31.136+07:00  INFO 20296 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-11-28T12:54:31.137+07:00  INFO 20296 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-11-28T12:54:34.621+07:00  INFO 6664 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 6664 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
-2026-11-28T12:54:34.621+07:00  INFO 6664 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-11-28T12:54:35.101+07:00  INFO 6664 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-28T12:54:35.141+07:00  INFO 6664 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 3 JPA repository interfaces.
-2026-11-28T12:54:35.552+07:00  INFO 6664 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-28T12:54:35.568+07:00  INFO 6664 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-28T12:54:35.568+07:00  INFO 6664 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-11-28T12:54:35.615+07:00  INFO 6664 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 960 ms
-2026-11-28T12:54:35.751+07:00  INFO 6664 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-28T12:54:35.807+07:00  INFO 6664 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
-2026-11-28T12:54:36.201+07:00  INFO 6664 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-28T12:54:36.236+07:00  INFO 6664 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-11-28T12:54:41.459+07:00  INFO 6664 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
-2026-11-28T12:54:41.460+07:00  INFO 6664 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-11-28T12:54:41.483+07:00  WARN 6664 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-28T12:54:41.500+07:00  INFO 6664 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-01T09:20:37.679+07:00  INFO 26244 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01T09:20:37.687+07:00  INFO 26244 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-01T09:20:37.691+07:00  INFO 26244 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:20:37.692+07:00  INFO 26244 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:20:37.694+07:00  INFO 26244 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:20:40.549+07:00  INFO 24272 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 24272 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:20:40.551+07:00  INFO 24272 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:20:41.008+07:00  INFO 24272 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:20:41.050+07:00  INFO 24272 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:20:41.418+07:00  INFO 24272 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:20:41.429+07:00  INFO 24272 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:20:41.429+07:00  INFO 24272 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:20:41.471+07:00  INFO 24272 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 884 ms
+2026-12-01T09:20:41.588+07:00  INFO 24272 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:20:41.627+07:00  INFO 24272 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:20:41.923+07:00  INFO 24272 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:20:41.946+07:00  INFO 24272 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:20:47.106+07:00  INFO 24272 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:20:47.107+07:00  INFO 24272 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:20:47.122+07:00  WARN 24272 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:20:47.135+07:00  INFO 24272 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:h2:file:./data/mydb]
 	Database driver: H2 JDBC Driver
 	Database dialect: H2Dialect
@@ -168,21 +560,62 @@ java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because 
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-11-28T12:54:42.423+07:00  INFO 6664 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-28T12:54:42.470+07:00  INFO 6664 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T12:54:43.034+07:00  INFO 6664 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-11-28T12:54:43.214+07:00  WARN 6664 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-28T12:54:43.553+07:00  INFO 6664 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
-2026-11-28T12:54:43.593+07:00  INFO 6664 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-28T12:54:43.597+07:00  INFO 6664 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 9.395 seconds (process running for 9.762)
-2026-11-28T12:54:46.938+07:00  INFO 6664 --- [tumblrclone] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-11-28T12:54:46.939+07:00  INFO 6664 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-11-28T12:54:46.941+07:00  INFO 6664 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
-2026-11-28T12:54:47.421+07:00 ERROR 6664 --- [tumblrclone] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: User with email test2@gmail.com already existed] with root cause
+2026-12-01T09:20:47.818+07:00  INFO 24272 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T09:20:47.859+07:00  INFO 24272 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:20:48.252+07:00  INFO 24272 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-01T09:20:48.437+07:00  WARN 24272 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T09:20:48.771+07:00  INFO 24272 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-12-01T09:20:48.811+07:00  INFO 24272 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-01T09:20:48.815+07:00  INFO 24272 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 8.674 seconds (process running for 9.017)
+2026-12-01T09:20:51.389+07:00  INFO 24272 --- [tumblrclone] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T09:20:51.389+07:00  INFO 24272 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T09:20:51.391+07:00  INFO 24272 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-01T09:21:41.456+07:00  INFO 24272 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01T09:21:41.463+07:00  INFO 24272 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-01T09:21:41.467+07:00  INFO 24272 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:21:41.468+07:00  INFO 24272 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:21:41.470+07:00  INFO 24272 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:21:44.506+07:00  INFO 20924 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 20924 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
+2026-12-01T09:21:44.506+07:00  INFO 20924 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T09:21:45.019+07:00  INFO 20924 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-01T09:21:45.061+07:00  INFO 20924 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 4 JPA repository interfaces.
+2026-12-01T09:21:45.444+07:00  INFO 20924 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-01T09:21:45.456+07:00  INFO 20924 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T09:21:45.456+07:00  INFO 20924 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01T09:21:45.498+07:00  INFO 20924 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 948 ms
+2026-12-01T09:21:45.621+07:00  INFO 20924 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-01T09:21:45.660+07:00  INFO 20924 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-01T09:21:45.963+07:00  INFO 20924 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-01T09:21:45.995+07:00  INFO 20924 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T09:21:51.194+07:00  INFO 20924 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
+2026-12-01T09:21:51.194+07:00  INFO 20924 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T09:21:51.211+07:00  WARN 20924 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-01T09:21:51.231+07:00  INFO 20924 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./data/mydb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: MYDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-01T09:21:51.904+07:00  INFO 20924 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-01T09:21:51.950+07:00  INFO 20924 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:21:52.360+07:00  INFO 20924 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-01T09:21:52.561+07:00  WARN 20924 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-01T09:21:52.892+07:00  INFO 20924 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
+2026-12-01T09:21:52.923+07:00  INFO 20924 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-01T09:21:52.923+07:00  INFO 20924 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 8.86 seconds (process running for 9.211)
+2026-12-01T09:22:07.593+07:00  INFO 20924 --- [tumblrclone] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T09:22:07.593+07:00  INFO 20924 --- [tumblrclone] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T09:22:07.598+07:00  INFO 20924 --- [tumblrclone] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-01T09:22:07.683+07:00 ERROR 20924 --- [tumblrclone] [http-nio-8080-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.ClassCastException: class java.lang.Long cannot be cast to class java.lang.Integer (java.lang.Long and java.lang.Integer are in module java.base of loader 'bootstrap')] with root cause
 
-java.lang.RuntimeException: User with email test2@gmail.com already existed
-	at com.qpn.tumblrclone.service.UserService.createUser(UserService.java:27) ~[classes/:na]
-	at com.qpn.tumblrclone.controller.UserController.createUser(UserController.java:31) ~[classes/:na]
+java.lang.ClassCastException: class java.lang.Long cannot be cast to class java.lang.Integer (java.lang.Long and java.lang.Integer are in module java.base of loader 'bootstrap')
+	at com.qpn.tumblrclone.controller.PostLikeController.like(PostLikeController.java:27) ~[classes/:na]
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.10.jar:7.0.10]
@@ -218,7 +651,7 @@ java.lang.RuntimeException: User with email test2@gmail.com already existed
 	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198) ~[spring-security-web-7.1.2.jar:7.1.2]
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387) ~[spring-security-web-7.1.2.jar:7.1.2]
-	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:176) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
+	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:209) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
 	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387) ~[spring-security-web-7.1.2.jar:7.1.2]
 	at org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:98) ~[spring-security-oauth2-resource-server-7.1.2.jar:7.1.2]
@@ -279,53 +712,8 @@ java.lang.RuntimeException: User with email test2@gmail.com already existed
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
 	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
 
-2026-11-28T12:55:12.612+07:00  INFO 6664 --- [tumblrclone] [http-nio-8080-exec-6] c.q.t.controller.UserController          : Find user 2
-2026-11-28T12:56:20.115+07:00  INFO 6664 --- [tumblrclone] [http-nio-8080-exec-10] c.q.t.service.FollowingService           : User 2 followed user 3
-2026-11-28T13:02:53.079+07:00  INFO 6664 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-28T13:02:53.086+07:00  INFO 6664 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-28T13:02:53.090+07:00  INFO 6664 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T13:02:53.092+07:00  INFO 6664 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-11-28T13:02:53.093+07:00  INFO 6664 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
-2026-11-28T13:02:56.167+07:00  INFO 1992 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Starting TumblrcloneApplication using Java 21.0.9 with PID 1992 (E:\Mine\Code\JavaProject\tumblrclone\tumblrclone\target\classes started by phamq in E:\Mine\Code\JavaProject\tumblrclone\tumblrclone)
-2026-11-28T13:02:56.169+07:00  INFO 1992 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-11-28T13:02:56.631+07:00  INFO 1992 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-28T13:02:56.676+07:00  INFO 1992 --- [tumblrclone] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 3 JPA repository interfaces.
-2026-11-28T13:02:57.055+07:00  INFO 1992 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-11-28T13:02:57.065+07:00  INFO 1992 --- [tumblrclone] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-28T13:02:57.065+07:00  INFO 1992 --- [tumblrclone] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-11-28T13:02:57.107+07:00  INFO 1992 --- [tumblrclone] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 906 ms
-2026-11-28T13:02:57.228+07:00  INFO 1992 --- [tumblrclone] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-28T13:02:57.271+07:00  INFO 1992 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
-2026-11-28T13:02:57.575+07:00  INFO 1992 --- [tumblrclone] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-28T13:02:57.598+07:00  INFO 1992 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-11-28T13:03:02.761+07:00  INFO 1992 --- [tumblrclone] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn1: url=jdbc:h2:file:./data/mydb user=SA
-2026-11-28T13:03:02.761+07:00  INFO 1992 --- [tumblrclone] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-11-28T13:03:02.776+07:00  WARN 1992 --- [tumblrclone] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-11-28T13:03:02.791+07:00  INFO 1992 --- [tumblrclone] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
-	Database JDBC URL [jdbc:h2:file:./data/mydb]
-	Database driver: H2 JDBC Driver
-	Database dialect: H2Dialect
-	Database version: 2.4.240
-	Default catalog/schema: MYDB/PUBLIC
-	Autocommit mode: undefined/unknown
-	Isolation level: READ_COMMITTED [default READ_COMMITTED]
-	JDBC fetch size: 100
-	Pool: DataSourceConnectionProvider
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-2026-11-28T13:03:03.496+07:00  INFO 1992 --- [tumblrclone] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-28T13:03:03.538+07:00  INFO 1992 --- [tumblrclone] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T13:03:03.978+07:00  INFO 1992 --- [tumblrclone] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-11-28T13:03:04.173+07:00  WARN 1992 --- [tumblrclone] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-11-28T13:03:04.531+07:00  INFO 1992 --- [tumblrclone] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./data/mydb'
-2026-11-28T13:03:04.579+07:00  INFO 1992 --- [tumblrclone] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-11-28T13:03:04.584+07:00  INFO 1992 --- [tumblrclone] [main] c.q.tumblrclone.TumblrcloneApplication   : Started TumblrcloneApplication in 8.813 seconds (process running for 9.165)
-2026-11-28T13:04:00.256+07:00  INFO 1992 --- [tumblrclone] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-11-28T13:04:00.256+07:00  INFO 1992 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-11-28T13:04:00.256+07:00  INFO 1992 --- [tumblrclone] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
-2026-11-28T13:04:00.820+07:00  INFO 1992 --- [tumblrclone] [http-nio-8080-exec-1] c.q.t.service.FollowingService           : User 2 unfollowed user 3
-2026-11-28T13:06:33.524+07:00  INFO 1992 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-28T13:06:33.531+07:00  INFO 1992 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-28T13:06:33.535+07:00  INFO 1992 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-28T13:06:33.537+07:00  INFO 1992 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-11-28T13:06:33.538+07:00  INFO 1992 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-01T09:23:40.063+07:00  INFO 20924 --- [tumblrclone] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01T09:23:40.071+07:00  INFO 20924 --- [tumblrclone] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-01T09:23:40.075+07:00  INFO 20924 --- [tumblrclone] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-01T09:23:40.077+07:00  INFO 20924 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-01T09:23:40.078+07:00  INFO 20924 --- [tumblrclone] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

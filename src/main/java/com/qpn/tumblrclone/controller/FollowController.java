@@ -8,28 +8,25 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.stereotype.Controller;
-import org.springframework.web.bind.annotation.DeleteMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.*;
 
 @Controller
 @Slf4j
-@RequestMapping("/follow")
+@RequestMapping("/api/user/follow/{otherUserId}")
 public class FollowController {
     @Autowired private FollowingService followingService;
 
     @PostMapping
-    public ResponseEntity<String> follow(@AuthenticationPrincipal Jwt jwt, @RequestBody FollowRequest request){
+    public ResponseEntity<String> follow(@AuthenticationPrincipal Jwt jwt, @PathVariable Integer otherUserId){
         Integer userId = Integer.valueOf(jwt.getSubject());
-        followingService.follow(userId, request);
+        followingService.follow(userId, otherUserId);
         return ResponseEntity.ok("Followed successfully");
     }
 
     @DeleteMapping
-    public ResponseEntity<String> unfollow(@AuthenticationPrincipal Jwt jwt, @RequestBody FollowRequest request){
+    public ResponseEntity<String> unfollow(@AuthenticationPrincipal Jwt jwt, @PathVariable Integer otherUserId){
         Integer userId = Integer.valueOf(jwt.getSubject());
-        followingService.unfollow(userId, request);
+        followingService.unfollow(userId, otherUserId);
         return ResponseEntity.ok("Unfollowed successfully");
     }
 }

@@ -16,4 +16,5 @@ public class UserResponse {
     private String displayName;
     private List<PostResponse> postResponses;
     private List<Integer> followingIds;
+    private List<String> likedPost;
 }

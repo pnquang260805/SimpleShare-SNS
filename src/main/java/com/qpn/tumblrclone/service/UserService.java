@@ -49,4 +49,7 @@ public class UserService {
         userRepository.delete(u);
     }
 
+    public boolean checkUserExist(Integer userId){
+        return userRepository.existsById(userId);
+    }
 }

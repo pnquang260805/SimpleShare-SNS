@@ -18,7 +18,7 @@ import java.util.List;
 
 @RestController
 @Slf4j
-@RequestMapping("/user") // Đây mới là routing
+@RequestMapping("/api/user") // Đây mới là routing
 public class UserController {
 
     @Autowired private UserService userService;

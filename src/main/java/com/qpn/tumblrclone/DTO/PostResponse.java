@@ -16,4 +16,5 @@ public class PostResponse {
     private String content;
     private LocalDateTime postedTime;
     private List<String> mediaUrl;
+    private List<Integer> likedBy;
 }

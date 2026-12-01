@@ -42,4 +42,7 @@ public class User {
     // mappedBy = "follower" → lấy các dòng Following mà follower = mình → mình đang follow ai
     @OneToMany(mappedBy = "followed")
     private List<Following> followed = new ArrayList<>();
+
+    @OneToMany(mappedBy = "user")
+    List<Likes> likes = new ArrayList<>();
 }

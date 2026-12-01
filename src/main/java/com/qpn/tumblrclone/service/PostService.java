@@ -68,4 +68,12 @@ public class PostService {
     public void deletePosts(List<Post> posts){
         postRepository.deleteAll(posts);
     }
+
+    public Post findPostById(String postId){
+        return postRepository.findById(postId).orElseThrow(() -> new RuntimeException("Post not found"));
+    }
+
+    public boolean checkPostExist(String postId){
+        return postRepository.existsById(postId);
+    }
 }

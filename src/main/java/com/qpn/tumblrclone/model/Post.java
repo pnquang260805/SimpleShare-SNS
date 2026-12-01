@@ -26,4 +26,7 @@ public class Post {
     private LocalDateTime postedTime;
 
     private List<String> mediaUrl = new ArrayList<>();
+
+    @OneToMany(mappedBy = "post")
+    List<Likes> likes = new ArrayList<>();
 }

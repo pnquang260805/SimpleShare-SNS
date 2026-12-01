@@ -16,27 +16,27 @@ public class FollowingService {
     @Autowired private FollowingRepository followingRepository;
     @Autowired private UserService userService;
 
-    public void follow(Integer followerId, FollowRequest request){ // followerId is "me"
-        if(followerId.equals(request.getFollowedId())){
+    public void follow(Integer followerId, Integer otherUserId){ // followerId is "me"
+        if(followerId.equals(otherUserId)){
             throw new RuntimeException("You cannot follow you");
         }
         // Không cần userservice để lấy người A và thêm người B
         User follower = userService.findById(followerId);
-        User followed = userService.findById(request.getFollowedId());
+        User followed = userService.findById(otherUserId);
         Following f = new Following();
         f.setFollowed(followed);
         f.setFollower(follower);
         f.setCreatedAt(LocalDateTime.now());
         followingRepository.save(f);
-        log.info(String.format("User %d followed user %d", followerId, request.getFollowedId()));
+        log.info(String.format("User %d followed user %d", followerId, otherUserId));
     }
 
-    public void unfollow(Integer followerId, FollowRequest request){
-        if(followerId.equals(request.getFollowedId())){
+    public void unfollow(Integer followerId, Integer otherUserId){
+        if(followerId.equals(otherUserId)){
             throw new RuntimeException("You cannot unfollow you");
         }
-        Following following = followingRepository.findByFollowerIdAndFollowedId(followerId, request.getFollowedId()).orElseThrow(() -> new RuntimeException("Cannot find record"));
+        Following following = followingRepository.findByFollowerIdAndFollowedId(followerId, otherUserId).orElseThrow(() -> new RuntimeException("Cannot find record"));
         followingRepository.delete(following);
-        log.info(String.format("User %d unfollowed user %d", followerId, request.getFollowedId()));
+        log.info(String.format("User %d unfollowed user %d", followerId, otherUserId));
     }
 }
