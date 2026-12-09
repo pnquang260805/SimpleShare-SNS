@@ -16,8 +16,6 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.UUID;
 
-// Đang lặp code validate user. Có thể làm thêm 1 hàm helper với param: (token, Integer id)
-
 @Service
 public class PostService {
     @Autowired private PostRepository postRepository;
